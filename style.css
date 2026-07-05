@@ -1,0 +1,11 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: #111;
+    color: white;
+}
+
+canvas {
+    background: #2d7a2d; /* mapa tipo grama */
+    border: 3px solid white;
+}
